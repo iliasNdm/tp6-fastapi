@@ -27,3 +27,10 @@ def test_info():
     r = client.get("/info")
     assert r.status_code == 200
     assert "app_name" in r.json()
+
+
+def test_medicine():
+    r = client.get("/medicine")
+    assert r.status_code == 200
+    assert "medicines" in r.json()
+    
