@@ -19,3 +19,9 @@ def health():
 @app.get("/info")
 def info():
     return {"app_name": APP_NAME, "environment": ENVIRONMENT}
+
+
+@app.get("/medicine")
+def medicine():
+    return {"medicines": ["Paracetamol", "Ibuprofen", "Amoxicillin"]}
+    
