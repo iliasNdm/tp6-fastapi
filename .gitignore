@@ -1,0 +1,13 @@
+# --- TP6 : secrets et état Terraform (ne jamais committer) ---
+kubeconfig-ci.yaml
+*.tfstate
+*.tfstate.*
+tfplan
+.terraform/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
